@@ -4,8 +4,10 @@ Onepage de una agencia de viajes. Pueden buscarse destinos y ver sugerencias de 
 
 [GitHub pages](https://glitchares.github.io/agencia-fueguina/)
 
+
 ## API
 API REST de Wikipedia (resumen de artículos). No requiere clave.
+
 
 ## INSTRUCCIONES: 
 - Entrá al link del deploy para acceder a la página.
@@ -16,7 +18,7 @@ API REST de Wikipedia (resumen de artículos). No requiere clave.
 - Enviá y corroborá que tus datos se hayan enviado. Toda la información del paquete debería llegarte a la dirección de mail.
 
 
-# ACLARACIONES
+## ACLARACIONES
 - La API de wikipedia no solo da resultados de destinos, sino que de cualquier artículo que pertenezca a la página. Hice un pequeño filtro en el script, pero no es perfecto.
 
 - Al envíar el formulario ningún mail puede llegar al usuario, es ficticio.
