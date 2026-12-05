@@ -38,7 +38,7 @@ btnArriba.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-//api REST  wikipedia
+//api REST wikipedia
 
 const API_URL = "https://es.wikipedia.org/api/rest_v1/page/summary";
 
@@ -60,8 +60,8 @@ async function obtenerDatos(url) {
         mensajeBuscador.textContent = "Ocurrió un error: " + error.message;
         return null;
     }
- 
 }
+
 
 function mostrarDestinos(lista) {
     contenedor.innerHTML = "";
@@ -84,6 +84,7 @@ function mostrarDestinos(lista) {
     });
 }
 
+//buscador
 const selector = document.getElementById("selector");
 const btnBuscar = document.getElementById("btnBuscar");
 
@@ -94,7 +95,6 @@ async function buscarTitulo(texto) {
     if (!resultado){
         return null;
     }
-
 
     const titulos = resultado[1];
 
@@ -121,7 +121,7 @@ async function buscarDestino(){
         return;
     }
 
-    const destino = await  obtenerDatos(`${API_URL}/${encodeURIComponent(titulo)}`)
+    const destino = await  obtenerDatos(`${API_URL}/${encodeURIComponent(titulo)}`);
     
     if (!destino){
         return;
@@ -152,6 +152,7 @@ selector.addEventListener("keydown", (evento) => {
         buscarDestino()
     }
 });
+
 
 //+sugerencias
 const btnSugerencias = document.getElementById("btnSugerencias");
@@ -302,6 +303,7 @@ formAgenda.addEventListener("submit", (evento) => {
     }
 });
 
+// año actual (2026) en el footer
 document.getElementById("anio").textContent = new Date().getFullYear();
 
 
