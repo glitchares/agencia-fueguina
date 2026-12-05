@@ -1,14 +1,14 @@
 :root {
   --color-texto:#f3d0b3;
-  --color-secundario: #19314d;
-  --color-fondo: #5f463f;
-  --color-exito: #95f1aa;
-  --color-advertencia:#eed078 ;
-  --color-terciario: #690b15;
-  --color-peligro: #ffaab2;
-  --color-info:#a2aeb3;
-  --fuente-principal:"PlayFair Display", serif ;
-  --color-tarjeta:#6f8ca4;
+  --color-fondo: #644941;
+  --color-header-footer:#166b6e;
+  --color-barra:#a2aeb3;
+  --color-botones:#9ef3b2;
+  --color-links-hover:#ffcf40;
+  --color-interaccion:#690b15;
+  --color-error:#ffaab2;
+  --color-footer-tarjeta:#001429;
+  --fuente-principal:"PlayFair Display", serif;
   --sombra-tarjeta: 0 4px 14px rgba(0, 0, 0, 0.09);
 }
 
@@ -19,14 +19,13 @@ html {font-size: 16px; scroll-behavior: smooth}
 
 
 header {
-  background-color: var(--color-tarjeta);
+  background-color: var(--color-header-footer);
   display: flex;
   justify-content:space-between;
   align-items: center;
   gap: 1rem;
   padding: 1rem;
   flex-wrap: wrap;
-
 }
 
 body {
@@ -42,16 +41,16 @@ main {
   padding: 1.5rem 1rem;
 }
 
+main a { color: var(--color-links-hover); }
 
-main a { color: var(--color-advertencia); }
-main a:hover { color: var(--color-terciario);}
-
+main a:hover { color: var(--color-interaccion);}
 
 main section { margin-bottom: 3rem;}
 
+main p {margin-bottom: 1rem;}
+
 h1, h2 { margin-bottom: 1rem;}
 
-main p {margin-bottom: 1rem;}
 
 #menu {
   display: none;
@@ -66,13 +65,16 @@ nav ul {
 
 nav a {
   display: block;
-  color:var(--color-advertencia);
+  color:var(--color-links-hover);
   text-decoration: none ;
   padding: 0.75rem;
 }
 
-nav a:hover{
-  color: var(--color-terciario);
+nav a:hover,
+#contacto p a:hover,
+#contacto div a:hover,
+#contacto address a:hover {
+  color: var(--color-interaccion);
 }
 
 #contenedor {
@@ -85,7 +87,7 @@ nav a:hover{
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  background-color: var(--color-secundario);
+  background-color: var(--color-footer-tarjeta);
   border-radius: 0.75rem;
   padding: 0.75rem;
   box-shadow: var(--sombra-tarjeta);
@@ -98,20 +100,18 @@ nav a:hover{
   object-position: top;
 }
 
-
 .tarjeta h3 {
   font-style: italic;
   font-weight: 300;
 }
 
 .tarjeta p {
-  color: var(--color-info);
+  color: var(--color-barra);
   text-align: start;
 }
 
-
 .tarjeta a {
-  color: var(--color-advertencia);
+  color: var(--color-links-hover);
 }
 
 #formulario-agenda {
@@ -122,13 +122,11 @@ nav a:hover{
   margin: 0 auto;
 }
 
-
 #formulario-agenda div {
   display: flex;
   flex-direction: column;
   gap: 0.25rem; 
 }
-
 
 #formulario-agenda input:not([type="radio"]),
 #formulario-agenda select,
@@ -140,11 +138,10 @@ nav a:hover{
   border-radius: 0.5rem;
 }
 
-
 #formulario-agenda input:focus,
 #formulario-agenda select:focus,
 #formulario-agenda textarea:focus {
-  border-color: var(--color-exito);
+  border-color: var(--color-botones);
 }
 
 fieldset label {
@@ -157,25 +154,19 @@ fieldset label {
   padding: 0.75rem 1.5rem;
   border: none;
   border-radius: 0.5rem;
-  background-color: var(--color-exito);
+  background-color: var(--color-botones);
   color: var(--color-fondo);
   cursor: pointer;
-
-}
-
-#formulario-agenda button:hover {
-  background-color: var(--color-advertencia);
-
 }
 
 .error {
   display: block;
-  color: var(--color-peligro);
+  color: var(--color-error);
 }
 
 
 #mensajeFormulario{
-  color: var(--color-exito);
+  color: var(--color-botones);
 }
 
 footer {
@@ -185,25 +176,18 @@ footer {
   gap: 0.5rem;
   padding: 1.5rem 1rem 5rem;
   text-align: center;
-  background-color: var(--color-tarjeta);
-  color: var(--color-secundario);
+  background-color: var(--color-header-footer);
+  color: var(--color-footer-tarjeta);
 }
 
 footer a {
-  color: var(--color-advertencia);
-}
-
-footer p a :hover,
-footer address a :hover{
-  color: var(--color-terciario);
+  color: var(--color-links-hover);
 }
 
 .enlaces-rapidos{
   display: flex;
   gap: 1rem;
 }
-
-
 
 #btnMenu {
   font-size: 1.5rem;
@@ -226,7 +210,7 @@ footer address a :hover{
   padding: 0.5rem 1rem;
   border: none;
   border-radius: 0.5rem;
-  background-color: var(--color-info);
+  background-color: var(--color-barra);
   color: var(--color-fondo);
 }
 
@@ -235,13 +219,12 @@ footer address a :hover{
   opacity: 1;
 }
 
-
 #btnBuscar{
   font: inherit;
   padding: 0.5rem 1rem;
   border: none;
   border-radius: 0.5rem;
-  background-color: var(--color-exito);
+  background-color: var(--color-botones);
   color: var(--color-fondo);
   cursor: pointer;
 
@@ -252,23 +235,30 @@ footer address a :hover{
   padding: 0.5rem 1rem;
   border: none;
   border-radius: 0.5rem;
-  background-color: var(--color-exito);
+  background-color: var(--color-botones);
   color: var(--color-fondo);
   cursor: pointer;
 
 }
 
 #btnArriba {
-    position: fixed;
-    font: inherit;
-    padding: 0.5rem 1rem;
-    border: none;
-    border-radius: 0.5rem;
-    background-color: var(--color-exito);
-    color: var(--color-fondo);
-    bottom: 20px;
-    right: 20px;
-    cursor: pointer;
+  position: fixed;
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: var(--color-botones);
+  color: var(--color-fondo);
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+
+#btnBuscar:hover,
+#btnSugerencias:hover,
+#btnArriba:hover,
+#formulario-agenda button:hover {
+  background-color: var(--color-links-hover);
 }
 
 @media (min-width: 768px){
@@ -286,13 +276,3 @@ footer address a :hover{
 
   }
 }
-
-
-
-
-
-
-
-
-
-    
