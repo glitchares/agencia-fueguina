@@ -178,15 +178,19 @@ footer {
   text-align: center;
   background-color: var(--color-header-footer);
   color: var(--color-footer-tarjeta);
+  border-top: 2px solid var(--color-links-hover);
 }
 
 footer a {
   color: var(--color-links-hover);
 }
 
+.links-contacto,
 .enlaces-rapidos{
   display: flex;
-  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
 }
 
 #btnMenu {
